@@ -11,6 +11,9 @@ export const mdxComponents = {
   ul: (props: React.ComponentProps<"ul">) => (
     <ul className="mt-6 list-disc space-y-2 pl-6 font-body text-lg leading-relaxed text-ink/90" {...props} />
   ),
+  ol: (props: React.ComponentProps<"ol">) => (
+    <ol className="mt-6 list-decimal space-y-2 pl-6 font-body text-lg leading-relaxed text-ink/90" {...props} />
+  ),
   li: (props: React.ComponentProps<"li">) => <li {...props} />,
   blockquote: (props: React.ComponentProps<"blockquote">) => (
     <blockquote
